@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Chai Portal ☕</title>
+
+    <style>
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        button {
+            padding: 15px 25px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        #yesBtn {
+            background: #4CAF50;
+            color: white;
+        }
+
+        #noBtn, #laterBtn {
+            background: #e53935;
+            color: white;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Chai peene chalenge? ☕️</h1>
+
+<div class="buttons">
+    <button id="yesBtn">Haan haan zaroor</button>
+    <button id="noBtn">NAHI</button>
+    <button id="laterBtn">Thodi der mein</button>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+    const laterBtn = document.getElementById("laterBtn");
+
+    yesBtn.addEventListener("click", function () {
+        alert("Let’s gooo ☕🔥");
+    });
+
+    function runAway(button) {
+        button.style.position = "absolute";
+        button.style.top = Math.random() * (window.innerHeight - 100) + "px";
+        button.style.left = Math.random() * (window.innerWidth - 150) + "px";
+    }
+
+    noBtn.addEventListener("mouseover", function () {
+        runAway(noBtn);
+    });
+
+    laterBtn.addEventListener("mouseover", function () {
+        runAway(laterBtn);
+    });
+
+});
+</script>
+
+</body>
+</html>
